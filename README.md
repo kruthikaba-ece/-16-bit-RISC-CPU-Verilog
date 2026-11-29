@@ -26,9 +26,6 @@ PC -> Instruction Memory -> Decoder -> Register File -> ALU -> Data Memory
 - SUB: 5 - 3 = 2 ✅
 - CPU Verified Successfully
 
-## Team
-- Kruthika - Main Design
-- Prathiksha - Testbench & Verification
 
 ## Tools Used
 Verilog HDL, EDA Playground, EPWave
